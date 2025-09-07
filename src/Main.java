@@ -33,6 +33,7 @@ public class Main {
                 System.out.println(arr[index]);
                 break;
             }
+            System.out.println(",");
         }
     }
     }
